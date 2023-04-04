@@ -1,0 +1,1 @@
+La memoria estatica guarda datos de manera local en el stack, cuando se deja de ejecutar el programa, se borran dichos datos. La memoria dinamica guarda datos en tiempo de ejecucion, dichos datos se guardaran en el heap. Para que se borren los datos de la memoria debemos liberarla
